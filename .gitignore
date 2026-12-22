@@ -43,3 +43,4 @@ tests/reports/coverage/
 # Thesis documents are kept outside the repository, not committed to it.
 *.pdf
 *.docx
+.manuscript
